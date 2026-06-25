@@ -1,0 +1,960 @@
+[
+    {
+        "block_id": 1,
+        "tx_id": "0x0a7b8f19a5aa27fe375146e9",
+        "timestamp": "2026-06-25T09:43:22.637986",
+        "previous_hash": "GENESIS",
+        "block_hash": "0a7b8f19a5aa27fe375146e9801ea8d7326aa6a6d4c5ac50a4e0355801f548fc",
+        "evidence": {
+            "input_type": "url",
+            "input_hash": "3f808b9a5ad32c28e17b9edab363e1ea74e4e9fc12ddf9b2dc2963aacd6ac9aa",
+            "threat_score": 100,
+            "risk_level": "CRITICAL",
+            "indicators": [
+                {
+                    "code": "missing_https",
+                    "label": "Missing HTTPS",
+                    "evidence": "The URL does not use HTTPS encryption."
+                },
+                {
+                    "code": "many_hyphens",
+                    "label": "Many hyphens in domain",
+                    "evidence": "The domain paypal-security-login-update.com contains several hyphens."
+                },
+                {
+                    "code": "suspicious_keywords",
+                    "label": "Suspicious keywords from Threat Intelligence Database",
+                    "evidence": "Detected keywords: login"
+                },
+                {
+                    "code": "brand_impersonation",
+                    "label": "Possible brand impersonation",
+                    "evidence": "The domain contains a reference to PayPal but is not the official domain paypal.com."
+                },
+                {
+                    "code": "login_form",
+                    "label": "Login or verification pattern detected",
+                    "evidence": "The URL combines a known brand with login, verification, or security wording."
+                }
+            ],
+            "timestamp": "2026-06-25T09:43:22.637986",
+            "previous_hash": "GENESIS"
+        }
+    },
+    {
+        "block_id": 2,
+        "tx_id": "0xc6f50c5b1080dc4e434d1dbb",
+        "timestamp": "2026-06-25T09:43:44.712382",
+        "previous_hash": "0a7b8f19a5aa27fe375146e9801ea8d7326aa6a6d4c5ac50a4e0355801f548fc",
+        "block_hash": "c6f50c5b1080dc4e434d1dbbb25f7ccb4e4f2644c6671acac20a897e8b4a9b57",
+        "evidence": {
+            "input_type": "email",
+            "input_hash": "3eaba385b8b89eb2e83c69dc84444a4446acaa3d2b4c7c2433c8ed8431391543",
+            "threat_score": 100,
+            "risk_level": "CRITICAL",
+            "indicators": [
+                {
+                    "code": "urgent_language",
+                    "label": "Social engineering wording detected",
+                    "evidence": "Keyword detected: urgent"
+                },
+                {
+                    "code": "credential_request",
+                    "label": "Credential theft pattern detected",
+                    "evidence": "Keyword detected: verify"
+                },
+                {
+                    "code": "credential_request",
+                    "label": "Credential theft pattern detected",
+                    "evidence": "Keyword detected: password"
+                },
+                {
+                    "code": "credential_request",
+                    "label": "Credential theft pattern detected",
+                    "evidence": "Keyword detected: login"
+                },
+                {
+                    "code": "missing_https",
+                    "label": "Missing HTTPS",
+                    "evidence": "The URL does not use HTTPS encryption."
+                },
+                {
+                    "code": "many_hyphens",
+                    "label": "Many hyphens in domain",
+                    "evidence": "The domain paypal-security-login-update.com contains several hyphens."
+                },
+                {
+                    "code": "suspicious_keywords",
+                    "label": "Suspicious keywords from Threat Intelligence Database",
+                    "evidence": "Detected keywords: login"
+                },
+                {
+                    "code": "brand_impersonation",
+                    "label": "Possible brand impersonation",
+                    "evidence": "The domain contains a reference to PayPal but is not the official domain paypal.com."
+                },
+                {
+                    "code": "login_form",
+                    "label": "Login or verification pattern detected",
+                    "evidence": "The URL combines a known brand with login, verification, or security wording."
+                },
+                {
+                    "code": "suspicious_keywords",
+                    "label": "Multiple suspicious keywords detected",
+                    "evidence": "Keywords from Threat Intelligence Database: urgent, suspend, verify, password, login"
+                }
+            ],
+            "timestamp": "2026-06-25T09:43:44.712382",
+            "previous_hash": "0a7b8f19a5aa27fe375146e9801ea8d7326aa6a6d4c5ac50a4e0355801f548fc"
+        }
+    },
+    {
+        "block_id": 3,
+        "tx_id": "0xc26a8268c7c1ffb46348e070",
+        "timestamp": "2026-06-25T10:36:57.486333",
+        "previous_hash": "c6f50c5b1080dc4e434d1dbbb25f7ccb4e4f2644c6671acac20a897e8b4a9b57",
+        "block_hash": "c26a8268c7c1ffb46348e070f4e4fa31a7046b0acc31070e01116bf7620c7a91",
+        "evidence": {
+            "input_type": "url",
+            "input_hash": "27850672f55146acbb4446872dd5650437b4032ada3862451181cf412127b659",
+            "threat_score": 0,
+            "risk_level": "LOW",
+            "indicators": [],
+            "timestamp": "2026-06-25T10:36:57.486333",
+            "previous_hash": "c6f50c5b1080dc4e434d1dbbb25f7ccb4e4f2644c6671acac20a897e8b4a9b57"
+        }
+    },
+    {
+        "block_id": 4,
+        "tx_id": "0xeb7975050396997c49af03c2",
+        "timestamp": "2026-06-25T10:37:12.876569",
+        "previous_hash": "c26a8268c7c1ffb46348e070f4e4fa31a7046b0acc31070e01116bf7620c7a91",
+        "block_hash": "eb7975050396997c49af03c253d6c982201a1a8104af1e6212a78a763bbdad3a",
+        "evidence": {
+            "input_type": "url",
+            "input_hash": "0739aa14864e1e314cd33b4065fbecd7b99d274246c3dbfffddc9c2b4aacc924",
+            "threat_score": 50,
+            "risk_level": "MEDIUM",
+            "indicators": [
+                {
+                    "code": "missing_https",
+                    "label": "Missing HTTPS",
+                    "evidence": "The URL does not use HTTPS encryption."
+                },
+                {
+                    "code": "brand_impersonation",
+                    "label": "Possible brand impersonation",
+                    "evidence": "The domain contains a reference to PayPal but is not the official domain paypal.com."
+                }
+            ],
+            "timestamp": "2026-06-25T10:37:12.876569",
+            "previous_hash": "c26a8268c7c1ffb46348e070f4e4fa31a7046b0acc31070e01116bf7620c7a91"
+        }
+    },
+    {
+        "block_id": 5,
+        "tx_id": "0x23acdd2164e4f2f7a6b3b5ac",
+        "timestamp": "2026-06-25T10:38:06.526345",
+        "previous_hash": "eb7975050396997c49af03c253d6c982201a1a8104af1e6212a78a763bbdad3a",
+        "block_hash": "23acdd2164e4f2f7a6b3b5acba30072b84d8b47a212ea45bb5f18811dc68456a",
+        "evidence": {
+            "input_type": "url",
+            "input_hash": "4c81565671d71e9e3d0ceaa934e32d2cd1d524a1a00481aeb84629793c9de6e8",
+            "threat_score": 50,
+            "risk_level": "MEDIUM",
+            "indicators": [
+                {
+                    "code": "missing_https",
+                    "label": "Missing HTTPS",
+                    "evidence": "The URL does not use HTTPS encryption."
+                },
+                {
+                    "code": "many_digits",
+                    "label": "Digits detected in domain",
+                    "evidence": "The domain from: support@university.example.com  hello,  your student portal maintenance is scheduled for tomorrow from 10:00 to 11:00. no action is required from your side.  best regards, it support team contains digits, which can indicate typosquatting."
+                },
+                {
+                    "code": "suspicious_domain",
+                    "label": "Unusually long domain",
+                    "evidence": "The domain is unusually long: from: support@university.example.com  hello,  your student portal maintenance is scheduled for tomorrow from 10:00 to 11:00. no action is required from your side.  best regards, it support team"
+                }
+            ],
+            "timestamp": "2026-06-25T10:38:06.526345",
+            "previous_hash": "eb7975050396997c49af03c253d6c982201a1a8104af1e6212a78a763bbdad3a"
+        }
+    },
+    {
+        "block_id": 6,
+        "tx_id": "0x8e86c92ed858e130af4c3678",
+        "timestamp": "2026-06-25T10:38:50.577640",
+        "previous_hash": "23acdd2164e4f2f7a6b3b5acba30072b84d8b47a212ea45bb5f18811dc68456a",
+        "block_hash": "8e86c92ed858e130af4c3678779951c58466953e5d741bcd621e00c2edae2146",
+        "evidence": {
+            "input_type": "email",
+            "input_hash": "480f29b782450943da470ce30c5647c1c9e8c8799fc284f668f8d32586c352d8",
+            "threat_score": 0,
+            "risk_level": "LOW",
+            "indicators": [],
+            "timestamp": "2026-06-25T10:38:50.577640",
+            "previous_hash": "23acdd2164e4f2f7a6b3b5acba30072b84d8b47a212ea45bb5f18811dc68456a"
+        }
+    },
+    {
+        "block_id": 7,
+        "tx_id": "0xc4c710ab8a9930f09b1e9978",
+        "timestamp": "2026-06-25T10:39:20.837505",
+        "previous_hash": "8e86c92ed858e130af4c3678779951c58466953e5d741bcd621e00c2edae2146",
+        "block_hash": "c4c710ab8a9930f09b1e9978b5bad71ff097ff6dfc22d62af23e4779076ffc77",
+        "evidence": {
+            "input_type": "email",
+            "input_hash": "fd0444309ab23a68e3608da5384b9deeaa076c50cc6101338168f3cae9c6e77f",
+            "threat_score": 0,
+            "risk_level": "LOW",
+            "indicators": [],
+            "timestamp": "2026-06-25T10:39:20.837505",
+            "previous_hash": "8e86c92ed858e130af4c3678779951c58466953e5d741bcd621e00c2edae2146"
+        }
+    },
+    {
+        "block_id": 8,
+        "tx_id": "0xe563243a568e7af5d0c84a8f",
+        "timestamp": "2026-06-25T10:39:22.764877",
+        "previous_hash": "c4c710ab8a9930f09b1e9978b5bad71ff097ff6dfc22d62af23e4779076ffc77",
+        "block_hash": "e563243a568e7af5d0c84a8f9e4a72575f8a9430edf1466c47acff192d3efc39",
+        "evidence": {
+            "input_type": "email",
+            "input_hash": "fd0444309ab23a68e3608da5384b9deeaa076c50cc6101338168f3cae9c6e77f",
+            "threat_score": 0,
+            "risk_level": "LOW",
+            "indicators": [],
+            "timestamp": "2026-06-25T10:39:22.764877",
+            "previous_hash": "c4c710ab8a9930f09b1e9978b5bad71ff097ff6dfc22d62af23e4779076ffc77"
+        }
+    },
+    {
+        "block_id": 9,
+        "tx_id": "0x271561cc0d4b17cad7644c22",
+        "timestamp": "2026-06-25T10:39:24.118847",
+        "previous_hash": "e563243a568e7af5d0c84a8f9e4a72575f8a9430edf1466c47acff192d3efc39",
+        "block_hash": "271561cc0d4b17cad7644c2276e00f1d947208a470ac9ccc98130b78f6f107f2",
+        "evidence": {
+            "input_type": "email",
+            "input_hash": "fd0444309ab23a68e3608da5384b9deeaa076c50cc6101338168f3cae9c6e77f",
+            "threat_score": 0,
+            "risk_level": "LOW",
+            "indicators": [],
+            "timestamp": "2026-06-25T10:39:24.118847",
+            "previous_hash": "e563243a568e7af5d0c84a8f9e4a72575f8a9430edf1466c47acff192d3efc39"
+        }
+    },
+    {
+        "block_id": 10,
+        "tx_id": "0x50014436f3cc2a93e2f928ec",
+        "timestamp": "2026-06-25T10:39:33.100683",
+        "previous_hash": "271561cc0d4b17cad7644c2276e00f1d947208a470ac9ccc98130b78f6f107f2",
+        "block_hash": "50014436f3cc2a93e2f928ec3c53f18305887932f014777f4bbd3bfeb8fec65e",
+        "evidence": {
+            "input_type": "email",
+            "input_hash": "5c6f1289dd2b7e6f31f9070b028fcbe006f04191dbe94a95054d98e4d3aeb794",
+            "threat_score": 70,
+            "risk_level": "HIGH",
+            "indicators": [
+                {
+                    "code": "urgent_language",
+                    "label": "Social engineering wording detected",
+                    "evidence": "Keyword detected: urgent"
+                },
+                {
+                    "code": "urgent_language",
+                    "label": "Social engineering wording detected",
+                    "evidence": "Keyword detected: immediately"
+                },
+                {
+                    "code": "credential_request",
+                    "label": "Credential theft pattern detected",
+                    "evidence": "Keyword detected: verify"
+                },
+                {
+                    "code": "suspicious_keywords",
+                    "label": "Multiple suspicious keywords detected",
+                    "evidence": "Keywords from Threat Intelligence Database: urgent, immediately, suspend, verify"
+                }
+            ],
+            "timestamp": "2026-06-25T10:39:33.100683",
+            "previous_hash": "271561cc0d4b17cad7644c2276e00f1d947208a470ac9ccc98130b78f6f107f2"
+        }
+    },
+    {
+        "block_id": 11,
+        "tx_id": "0x0e36920d63084321380c129e",
+        "timestamp": "2026-06-25T10:43:54.198061",
+        "previous_hash": "50014436f3cc2a93e2f928ec3c53f18305887932f014777f4bbd3bfeb8fec65e",
+        "block_hash": "0e36920d63084321380c129efae9f09e70d4c8ea1cdd2268f7c399d1a53e4396",
+        "evidence": {
+            "input_type": "email",
+            "input_hash": "5c6f1289dd2b7e6f31f9070b028fcbe006f04191dbe94a95054d98e4d3aeb794",
+            "threat_score": 70,
+            "risk_level": "HIGH",
+            "indicators": [
+                {
+                    "code": "urgent_language",
+                    "label": "Social engineering wording detected",
+                    "evidence": "Keyword detected: urgent"
+                },
+                {
+                    "code": "urgent_language",
+                    "label": "Social engineering wording detected",
+                    "evidence": "Keyword detected: immediately"
+                },
+                {
+                    "code": "credential_request",
+                    "label": "Credential theft pattern detected",
+                    "evidence": "Keyword detected: verify"
+                },
+                {
+                    "code": "suspicious_keywords",
+                    "label": "Multiple suspicious keywords detected",
+                    "evidence": "Keywords from Threat Intelligence Database: urgent, immediately, suspend, verify"
+                }
+            ],
+            "timestamp": "2026-06-25T10:43:54.198061",
+            "previous_hash": "50014436f3cc2a93e2f928ec3c53f18305887932f014777f4bbd3bfeb8fec65e"
+        }
+    },
+    {
+        "block_id": 12,
+        "tx_id": "0x483323b67e78344043fe5345",
+        "timestamp": "2026-06-25T10:46:40.448018",
+        "previous_hash": "0e36920d63084321380c129efae9f09e70d4c8ea1cdd2268f7c399d1a53e4396",
+        "block_hash": "483323b67e78344043fe5345fb7e0e9fe03090e5b14103002ef451f3154898b1",
+        "evidence": {
+            "input_type": "email",
+            "input_hash": "cc37d7c8fd16a98ba7d2a2ed744be2f00a669427cc10b7b5decd57f7bad36385",
+            "threat_score": 0,
+            "risk_level": "LOW",
+            "indicators": [],
+            "timestamp": "2026-06-25T10:46:40.448018",
+            "previous_hash": "0e36920d63084321380c129efae9f09e70d4c8ea1cdd2268f7c399d1a53e4396"
+        }
+    },
+    {
+        "block_id": 13,
+        "tx_id": "0x01e862d3fcce3a2b19b654ac",
+        "timestamp": "2026-06-25T10:49:48.725555",
+        "previous_hash": "483323b67e78344043fe5345fb7e0e9fe03090e5b14103002ef451f3154898b1",
+        "block_hash": "01e862d3fcce3a2b19b654ac2f278482657dda26e312083a631e6cac15da3c05",
+        "evidence": {
+            "input_type": "email",
+            "input_hash": "59d11ffd1bbcc36b62c910f5f2ca81385272be25d7be7f693f19c41fdec09b7e",
+            "threat_score": 100,
+            "risk_level": "CRITICAL",
+            "indicators": [
+                {
+                    "code": "urgent_language",
+                    "label": "Social engineering wording detected",
+                    "evidence": "Keyword detected: urgent"
+                },
+                {
+                    "code": "credential_request",
+                    "label": "Credential theft pattern detected",
+                    "evidence": "Keyword detected: verify"
+                },
+                {
+                    "code": "credential_request",
+                    "label": "Credential theft pattern detected",
+                    "evidence": "Keyword detected: password"
+                },
+                {
+                    "code": "credential_request",
+                    "label": "Credential theft pattern detected",
+                    "evidence": "Keyword detected: login"
+                },
+                {
+                    "code": "missing_https",
+                    "label": "Missing HTTPS",
+                    "evidence": "The URL does not use HTTPS encryption."
+                },
+                {
+                    "code": "many_hyphens",
+                    "label": "Many hyphens in domain",
+                    "evidence": "The domain paypal-security-login-update.test contains several hyphens."
+                },
+                {
+                    "code": "suspicious_keywords",
+                    "label": "Suspicious keywords from Threat Intelligence Database",
+                    "evidence": "Detected keywords: login"
+                },
+                {
+                    "code": "brand_impersonation",
+                    "label": "Possible brand impersonation",
+                    "evidence": "The domain contains a reference to PayPal but is not the official domain paypal.com."
+                },
+                {
+                    "code": "login_form",
+                    "label": "Login or verification pattern detected",
+                    "evidence": "The URL combines a known brand with login, verification, or security wording."
+                },
+                {
+                    "code": "suspicious_keywords",
+                    "label": "Multiple suspicious keywords detected",
+                    "evidence": "Keywords from Threat Intelligence Database: urgent, suspend, verify, password, login"
+                }
+            ],
+            "timestamp": "2026-06-25T10:49:48.725555",
+            "previous_hash": "483323b67e78344043fe5345fb7e0e9fe03090e5b14103002ef451f3154898b1"
+        }
+    },
+    {
+        "block_id": 14,
+        "tx_id": "0x44e3507d3803419d889c0c77",
+        "timestamp": "2026-06-25T10:51:44.068768",
+        "previous_hash": "01e862d3fcce3a2b19b654ac2f278482657dda26e312083a631e6cac15da3c05",
+        "block_hash": "44e3507d3803419d889c0c77d74daca14e2b0f4ddce389803d9a730ed623363a",
+        "evidence": {
+            "input_type": "email",
+            "input_hash": "c19fa94185209274f9be0a65af6730f317cb956e25c7cb86f7fc3d69b2a0cfcf",
+            "threat_score": 100,
+            "risk_level": "CRITICAL",
+            "indicators": [
+                {
+                    "code": "credential_request",
+                    "label": "Credential theft pattern detected",
+                    "evidence": "Keyword detected: login"
+                },
+                {
+                    "code": "urgent_language",
+                    "label": "Social engineering wording detected",
+                    "evidence": "Keyword detected: security alert"
+                },
+                {
+                    "code": "missing_https",
+                    "label": "Missing HTTPS",
+                    "evidence": "The URL does not use HTTPS encryption."
+                },
+                {
+                    "code": "many_hyphens",
+                    "label": "Many hyphens in domain",
+                    "evidence": "The domain bnpparibas-secure-verification-login.test contains several hyphens."
+                },
+                {
+                    "code": "suspicious_keywords",
+                    "label": "Suspicious keywords from Threat Intelligence Database",
+                    "evidence": "Detected keywords: login"
+                },
+                {
+                    "code": "brand_impersonation",
+                    "label": "Possible brand impersonation",
+                    "evidence": "The domain contains a reference to BNP Paribas but is not the official domain bnpparibas.fr."
+                },
+                {
+                    "code": "brand_impersonation",
+                    "label": "Possible brand impersonation",
+                    "evidence": "The domain contains a reference to BNP Paribas but is not the official domain mabanque.bnpparibas."
+                },
+                {
+                    "code": "suspicious_domain",
+                    "label": "Unusually long domain",
+                    "evidence": "The domain is unusually long: bnpparibas-secure-verification-login.test"
+                },
+                {
+                    "code": "login_form",
+                    "label": "Login or verification pattern detected",
+                    "evidence": "The URL combines a known brand with login, verification, or security wording."
+                },
+                {
+                    "code": "suspicious_keywords",
+                    "label": "Multiple suspicious keywords detected",
+                    "evidence": "Keywords from Threat Intelligence Database: blocked, login, security alert, limited access"
+                }
+            ],
+            "timestamp": "2026-06-25T10:51:44.068768",
+            "previous_hash": "01e862d3fcce3a2b19b654ac2f278482657dda26e312083a631e6cac15da3c05"
+        }
+    },
+    {
+        "block_id": 15,
+        "tx_id": "0x48eb4be110ae8fa42323da5e",
+        "timestamp": "2026-06-25T10:51:55.859522",
+        "previous_hash": "44e3507d3803419d889c0c77d74daca14e2b0f4ddce389803d9a730ed623363a",
+        "block_hash": "48eb4be110ae8fa42323da5e9170aa65cdaaafe81ba208523fa84d66688e6704",
+        "evidence": {
+            "input_type": "email",
+            "input_hash": "6bfbc256cca4b03848f9a828e63347464c3d3d0e9b7a25906677128aaaf931ac",
+            "threat_score": 100,
+            "risk_level": "CRITICAL",
+            "indicators": [
+                {
+                    "code": "financial_request",
+                    "label": "Financial fraud pattern detected",
+                    "evidence": "Keyword detected: bank"
+                },
+                {
+                    "code": "financial_request",
+                    "label": "Financial fraud pattern detected",
+                    "evidence": "Keyword detected: payment"
+                },
+                {
+                    "code": "financial_request",
+                    "label": "Financial fraud pattern detected",
+                    "evidence": "Keyword detected: refund"
+                },
+                {
+                    "code": "missing_https",
+                    "label": "Missing HTTPS",
+                    "evidence": "The URL does not use HTTPS encryption."
+                },
+                {
+                    "code": "many_hyphens",
+                    "label": "Many hyphens in domain",
+                    "evidence": "The domain refund-payment-confirmation.test contains several hyphens."
+                },
+                {
+                    "code": "suspicious_keywords",
+                    "label": "Suspicious keywords from Threat Intelligence Database",
+                    "evidence": "Detected keywords: payment, refund"
+                },
+                {
+                    "code": "suspicious_keywords",
+                    "label": "Multiple suspicious keywords detected",
+                    "evidence": "Keywords from Threat Intelligence Database: bank, payment, refund"
+                }
+            ],
+            "timestamp": "2026-06-25T10:51:55.859522",
+            "previous_hash": "44e3507d3803419d889c0c77d74daca14e2b0f4ddce389803d9a730ed623363a"
+        }
+    },
+    {
+        "block_id": 16,
+        "tx_id": "0xfe3deb32a1c6ac95c5fb7919",
+        "timestamp": "2026-06-25T10:52:16.067637",
+        "previous_hash": "48eb4be110ae8fa42323da5e9170aa65cdaaafe81ba208523fa84d66688e6704",
+        "block_hash": "fe3deb32a1c6ac95c5fb7919b1e50860053b117b6e6593c2359ea4d30c0dbe2d",
+        "evidence": {
+            "input_type": "url",
+            "input_hash": "ddb292619a581a0272e2742963b8d057ee4bbf2ef6330ed33701bf139d4923f4",
+            "threat_score": 40,
+            "risk_level": "MEDIUM",
+            "indicators": [
+                {
+                    "code": "missing_https",
+                    "label": "Missing HTTPS",
+                    "evidence": "The URL does not use HTTPS encryption."
+                },
+                {
+                    "code": "suspicious_domain",
+                    "label": "Unusually long domain",
+                    "evidence": "The domain is unusually long: from: notification@example.test  hello,  please check your account notification here: http:"
+                }
+            ],
+            "timestamp": "2026-06-25T10:52:16.067637",
+            "previous_hash": "48eb4be110ae8fa42323da5e9170aa65cdaaafe81ba208523fa84d66688e6704"
+        }
+    },
+    {
+        "block_id": 17,
+        "tx_id": "0x6872241b5b458b5b618b05d8",
+        "timestamp": "2026-06-25T10:52:52.784720",
+        "previous_hash": "fe3deb32a1c6ac95c5fb7919b1e50860053b117b6e6593c2359ea4d30c0dbe2d",
+        "block_hash": "6872241b5b458b5b618b05d8788235cf58735f4b9a6d6c0e4fb5bae158f54ea6",
+        "evidence": {
+            "input_type": "url",
+            "input_hash": "ddb292619a581a0272e2742963b8d057ee4bbf2ef6330ed33701bf139d4923f4",
+            "threat_score": 40,
+            "risk_level": "MEDIUM",
+            "indicators": [
+                {
+                    "code": "missing_https",
+                    "label": "Missing HTTPS",
+                    "evidence": "The URL does not use HTTPS encryption."
+                },
+                {
+                    "code": "suspicious_domain",
+                    "label": "Unusually long domain",
+                    "evidence": "The domain is unusually long: from: notification@example.test  hello,  please check your account notification here: http:"
+                }
+            ],
+            "timestamp": "2026-06-25T10:52:52.784720",
+            "previous_hash": "fe3deb32a1c6ac95c5fb7919b1e50860053b117b6e6593c2359ea4d30c0dbe2d"
+        }
+    },
+    {
+        "block_id": 18,
+        "tx_id": "0x242053c4dfaf8c4bbbb08bf5",
+        "timestamp": "2026-06-25T10:56:20.163532",
+        "previous_hash": "6872241b5b458b5b618b05d8788235cf58735f4b9a6d6c0e4fb5bae158f54ea6",
+        "block_hash": "242053c4dfaf8c4bbbb08bf540d08c298eb9b240ad102596c4264500abf1f526",
+        "evidence": {
+            "input_type": "email",
+            "input_hash": "6bfbc256cca4b03848f9a828e63347464c3d3d0e9b7a25906677128aaaf931ac",
+            "threat_score": 100,
+            "risk_level": "CRITICAL",
+            "indicators": [
+                {
+                    "code": "financial_request",
+                    "label": "Financial fraud pattern detected",
+                    "evidence": "Keyword detected: bank"
+                },
+                {
+                    "code": "financial_request",
+                    "label": "Financial fraud pattern detected",
+                    "evidence": "Keyword detected: payment"
+                },
+                {
+                    "code": "financial_request",
+                    "label": "Financial fraud pattern detected",
+                    "evidence": "Keyword detected: refund"
+                },
+                {
+                    "code": "missing_https",
+                    "label": "Missing HTTPS",
+                    "evidence": "The URL does not use HTTPS encryption."
+                },
+                {
+                    "code": "many_hyphens",
+                    "label": "Many hyphens in domain",
+                    "evidence": "The domain refund-payment-confirmation.test contains several hyphens."
+                },
+                {
+                    "code": "suspicious_keywords",
+                    "label": "Suspicious keywords from Threat Intelligence Database",
+                    "evidence": "Detected keywords: payment, refund"
+                },
+                {
+                    "code": "suspicious_keywords",
+                    "label": "Multiple suspicious keywords detected",
+                    "evidence": "Keywords from Threat Intelligence Database: bank, payment, refund"
+                }
+            ],
+            "timestamp": "2026-06-25T10:56:20.163532",
+            "previous_hash": "6872241b5b458b5b618b05d8788235cf58735f4b9a6d6c0e4fb5bae158f54ea6"
+        }
+    },
+    {
+        "block_id": 19,
+        "tx_id": "0x97808901646f5beb37d499b6",
+        "timestamp": "2026-06-25T10:57:49.577276",
+        "previous_hash": "242053c4dfaf8c4bbbb08bf540d08c298eb9b240ad102596c4264500abf1f526",
+        "block_hash": "97808901646f5beb37d499b67faeccf00cff086e990dc1efef248fec5ba7321a",
+        "evidence": {
+            "input_type": "url",
+            "input_hash": "ac6bb669e40e44a8d9f8f0c94dfc63734049dcf6219aac77f02edf94b9162c09",
+            "threat_score": 0,
+            "risk_level": "LOW",
+            "indicators": [],
+            "timestamp": "2026-06-25T10:57:49.577276",
+            "previous_hash": "242053c4dfaf8c4bbbb08bf540d08c298eb9b240ad102596c4264500abf1f526"
+        }
+    },
+    {
+        "block_id": 20,
+        "tx_id": "0x5509878c84d11ffb4c388b73",
+        "timestamp": "2026-06-25T10:58:19.622707",
+        "previous_hash": "97808901646f5beb37d499b67faeccf00cff086e990dc1efef248fec5ba7321a",
+        "block_hash": "5509878c84d11ffb4c388b73f89561d3f80863af866cb9820f47852d12786b67",
+        "evidence": {
+            "input_type": "url",
+            "input_hash": "79adddb844d47be2fbab56f6da1749e57c8b822241feb314ca72c8bfef91aa9a",
+            "threat_score": 20,
+            "risk_level": "LOW",
+            "indicators": [
+                {
+                    "code": "shortened_url",
+                    "label": "Shortened URL detected",
+                    "evidence": "The domain www.microsoft.com is a known URL shortener."
+                }
+            ],
+            "timestamp": "2026-06-25T10:58:19.622707",
+            "previous_hash": "97808901646f5beb37d499b67faeccf00cff086e990dc1efef248fec5ba7321a"
+        }
+    },
+    {
+        "block_id": 21,
+        "tx_id": "0xe80af45b1ae9cf4c11285487",
+        "timestamp": "2026-06-25T10:59:00.582734",
+        "previous_hash": "5509878c84d11ffb4c388b73f89561d3f80863af866cb9820f47852d12786b67",
+        "block_hash": "e80af45b1ae9cf4c11285487345b9a108bafc9376bb63b364ab515391056d280",
+        "evidence": {
+            "input_type": "url",
+            "input_hash": "79adddb844d47be2fbab56f6da1749e57c8b822241feb314ca72c8bfef91aa9a",
+            "threat_score": 20,
+            "risk_level": "LOW",
+            "indicators": [
+                {
+                    "code": "shortened_url",
+                    "label": "Shortened URL detected",
+                    "evidence": "The domain www.microsoft.com is a known URL shortener."
+                }
+            ],
+            "timestamp": "2026-06-25T10:59:00.582734",
+            "previous_hash": "5509878c84d11ffb4c388b73f89561d3f80863af866cb9820f47852d12786b67"
+        }
+    },
+    {
+        "block_id": 22,
+        "tx_id": "0x604da57da6d5c0e0325d121f",
+        "timestamp": "2026-06-25T10:59:15.315525",
+        "previous_hash": "e80af45b1ae9cf4c11285487345b9a108bafc9376bb63b364ab515391056d280",
+        "block_hash": "604da57da6d5c0e0325d121fd337c9a29aa35afbc498651e8b4de90bca6e9847",
+        "evidence": {
+            "input_type": "url",
+            "input_hash": "79adddb844d47be2fbab56f6da1749e57c8b822241feb314ca72c8bfef91aa9a",
+            "threat_score": 20,
+            "risk_level": "LOW",
+            "indicators": [
+                {
+                    "code": "shortened_url",
+                    "label": "Shortened URL detected",
+                    "evidence": "The domain www.microsoft.com is a known URL shortener."
+                }
+            ],
+            "timestamp": "2026-06-25T10:59:15.315525",
+            "previous_hash": "e80af45b1ae9cf4c11285487345b9a108bafc9376bb63b364ab515391056d280"
+        }
+    },
+    {
+        "block_id": 23,
+        "tx_id": "0x9660bb2c9a2afffecb735bdf",
+        "timestamp": "2026-06-25T10:59:52.947054",
+        "previous_hash": "604da57da6d5c0e0325d121fd337c9a29aa35afbc498651e8b4de90bca6e9847",
+        "block_hash": "9660bb2c9a2afffecb735bdff412eb9d40f323f0caabca0d2536a4590d3ead1e",
+        "evidence": {
+            "input_type": "url",
+            "input_hash": "f0e6a6a97042a4f1f1c87f5f7d44315b2d852c2df5c7991cc66241bf7072d1c4",
+            "threat_score": 50,
+            "risk_level": "MEDIUM",
+            "indicators": [
+                {
+                    "code": "missing_https",
+                    "label": "Missing HTTPS",
+                    "evidence": "The URL does not use HTTPS encryption."
+                },
+                {
+                    "code": "typosquatting",
+                    "label": "Possible typosquatting detected",
+                    "evidence": "The domain example.com looks similar to the official domain apple.com. Similarity score: 0.78"
+                }
+            ],
+            "timestamp": "2026-06-25T10:59:52.947054",
+            "previous_hash": "604da57da6d5c0e0325d121fd337c9a29aa35afbc498651e8b4de90bca6e9847"
+        }
+    },
+    {
+        "block_id": 24,
+        "tx_id": "0xbf71c48019c146bb9bab503e",
+        "timestamp": "2026-06-25T11:01:58.502125",
+        "previous_hash": "9660bb2c9a2afffecb735bdff412eb9d40f323f0caabca0d2536a4590d3ead1e",
+        "block_hash": "bf71c48019c146bb9bab503ed5579d42e14fce1886bc0eb0edcb3b7b13a2975b",
+        "evidence": {
+            "input_type": "email",
+            "input_hash": "6bfbc256cca4b03848f9a828e63347464c3d3d0e9b7a25906677128aaaf931ac",
+            "threat_score": 100,
+            "risk_level": "CRITICAL",
+            "indicators": [
+                {
+                    "code": "financial_request",
+                    "label": "Financial fraud pattern detected",
+                    "evidence": "Keyword detected: bank"
+                },
+                {
+                    "code": "financial_request",
+                    "label": "Financial fraud pattern detected",
+                    "evidence": "Keyword detected: payment"
+                },
+                {
+                    "code": "financial_request",
+                    "label": "Financial fraud pattern detected",
+                    "evidence": "Keyword detected: refund"
+                },
+                {
+                    "code": "missing_https",
+                    "label": "Missing HTTPS",
+                    "evidence": "The URL does not use HTTPS encryption."
+                },
+                {
+                    "code": "many_hyphens",
+                    "label": "Many hyphens in domain",
+                    "evidence": "The domain refund-payment-confirmation.test contains several hyphens."
+                },
+                {
+                    "code": "suspicious_keywords",
+                    "label": "Suspicious keywords from Threat Intelligence Database",
+                    "evidence": "Detected keywords: payment, refund"
+                },
+                {
+                    "code": "suspicious_keywords",
+                    "label": "Multiple suspicious keywords detected",
+                    "evidence": "Keywords from Threat Intelligence Database: bank, payment, refund"
+                }
+            ],
+            "timestamp": "2026-06-25T11:01:58.502125",
+            "previous_hash": "9660bb2c9a2afffecb735bdff412eb9d40f323f0caabca0d2536a4590d3ead1e"
+        }
+    },
+    {
+        "block_id": 25,
+        "tx_id": "0x7d09085f0aeac9f3605b6251",
+        "timestamp": "2026-06-25T11:05:08.344102",
+        "previous_hash": "bf71c48019c146bb9bab503ed5579d42e14fce1886bc0eb0edcb3b7b13a2975b",
+        "block_hash": "7d09085f0aeac9f3605b6251bb6ba5044c23031307eed82a17a229db4915c0fe",
+        "evidence": {
+            "input_type": "email",
+            "input_hash": "59d11ffd1bbcc36b62c910f5f2ca81385272be25d7be7f693f19c41fdec09b7e",
+            "threat_score": 100,
+            "risk_level": "CRITICAL",
+            "indicators": [
+                {
+                    "code": "urgent_language",
+                    "label": "Social engineering wording detected",
+                    "evidence": "Keyword detected: urgent"
+                },
+                {
+                    "code": "credential_request",
+                    "label": "Credential theft pattern detected",
+                    "evidence": "Keyword detected: verify"
+                },
+                {
+                    "code": "credential_request",
+                    "label": "Credential theft pattern detected",
+                    "evidence": "Keyword detected: password"
+                },
+                {
+                    "code": "credential_request",
+                    "label": "Credential theft pattern detected",
+                    "evidence": "Keyword detected: login"
+                },
+                {
+                    "code": "missing_https",
+                    "label": "Missing HTTPS",
+                    "evidence": "The URL does not use HTTPS encryption."
+                },
+                {
+                    "code": "many_hyphens",
+                    "label": "Many hyphens in domain",
+                    "evidence": "The domain paypal-security-login-update.test contains several hyphens."
+                },
+                {
+                    "code": "suspicious_keywords",
+                    "label": "Suspicious keywords from Threat Intelligence Database",
+                    "evidence": "Detected keywords: login"
+                },
+                {
+                    "code": "brand_impersonation",
+                    "label": "Possible brand impersonation",
+                    "evidence": "The domain contains a reference to PayPal but is not the official domain paypal.com."
+                },
+                {
+                    "code": "login_form",
+                    "label": "Login or verification pattern detected",
+                    "evidence": "The URL combines a known brand with login, verification, or security wording."
+                },
+                {
+                    "code": "suspicious_keywords",
+                    "label": "Multiple suspicious keywords detected",
+                    "evidence": "Keywords from Threat Intelligence Database: urgent, suspend, verify, password, login"
+                }
+            ],
+            "timestamp": "2026-06-25T11:05:08.344102",
+            "previous_hash": "bf71c48019c146bb9bab503ed5579d42e14fce1886bc0eb0edcb3b7b13a2975b"
+        }
+    },
+    {
+        "block_id": 26,
+        "tx_id": "0x78e82f8e5d2b4ff1082d156b",
+        "timestamp": "2026-06-25T11:05:21.708916",
+        "previous_hash": "7d09085f0aeac9f3605b6251bb6ba5044c23031307eed82a17a229db4915c0fe",
+        "block_hash": "78e82f8e5d2b4ff1082d156b94e58906fe6e006a8d84315558845210f8e953e0",
+        "evidence": {
+            "input_type": "email",
+            "input_hash": "ed4a159961d7ca6a5dc005e36ffa6776bead7dfd5b0157b796653ad7d8c63602",
+            "threat_score": 0,
+            "risk_level": "LOW",
+            "indicators": [],
+            "timestamp": "2026-06-25T11:05:21.708916",
+            "previous_hash": "7d09085f0aeac9f3605b6251bb6ba5044c23031307eed82a17a229db4915c0fe"
+        }
+    },
+    {
+        "block_id": 27,
+        "tx_id": "0x62511bd36f13e82fc18edc0a",
+        "timestamp": "2026-06-25T11:17:35.135003",
+        "previous_hash": "78e82f8e5d2b4ff1082d156b94e58906fe6e006a8d84315558845210f8e953e0",
+        "block_hash": "62511bd36f13e82fc18edc0aa2983b08d5cfbf1bcdce52d0c7dba4d8bd7226ca",
+        "evidence": {
+            "input_type": "url",
+            "input_hash": "3c6ceed95e493f777de7bf96c16357ca6bf0c1163fa4d5afff75704296d25bf5",
+            "threat_score": 75,
+            "risk_level": "HIGH",
+            "indicators": [
+                {
+                    "code": "missing_https",
+                    "label": "Missing HTTPS",
+                    "evidence": "The URL does not use HTTPS encryption."
+                },
+                {
+                    "code": "many_hyphens",
+                    "label": "Many hyphens in domain",
+                    "evidence": "The domain paypa1-login-security.test contains several hyphens."
+                },
+                {
+                    "code": "suspicious_keywords",
+                    "label": "Suspicious keywords from Threat Intelligence Database",
+                    "evidence": "Detected keywords: login"
+                },
+                {
+                    "code": "brand_impersonation",
+                    "label": "Possible brand impersonation",
+                    "evidence": "The domain contains a reference to PayPal but is not the official domain paypal.com."
+                }
+            ],
+            "timestamp": "2026-06-25T11:17:35.135003",
+            "previous_hash": "78e82f8e5d2b4ff1082d156b94e58906fe6e006a8d84315558845210f8e953e0"
+        }
+    },
+    {
+        "block_id": 28,
+        "tx_id": "0x78a62af889e9f0ac1aba46b5",
+        "timestamp": "2026-06-25T11:17:45.119974",
+        "previous_hash": "62511bd36f13e82fc18edc0aa2983b08d5cfbf1bcdce52d0c7dba4d8bd7226ca",
+        "block_hash": "78a62af889e9f0ac1aba46b59ceb28ae72620bc3d9bfd9e835454797b20a4da4",
+        "evidence": {
+            "input_type": "url",
+            "input_hash": "b2271648b746cd93105f27d9b9faa646c4a173c22f083d79857b800e728d480e",
+            "threat_score": 100,
+            "risk_level": "CRITICAL",
+            "indicators": [
+                {
+                    "code": "missing_https",
+                    "label": "Missing HTTPS",
+                    "evidence": "The URL does not use HTTPS encryption."
+                },
+                {
+                    "code": "many_hyphens",
+                    "label": "Many hyphens in domain",
+                    "evidence": "The domain paypal-account-security-verification-login-update-center.test contains several hyphens."
+                },
+                {
+                    "code": "suspicious_keywords",
+                    "label": "Suspicious keywords from Threat Intelligence Database",
+                    "evidence": "Detected keywords: login"
+                },
+                {
+                    "code": "brand_impersonation",
+                    "label": "Possible brand impersonation",
+                    "evidence": "The domain contains a reference to PayPal but is not the official domain paypal.com."
+                },
+                {
+                    "code": "suspicious_domain",
+                    "label": "Unusually long domain",
+                    "evidence": "The domain is unusually long: paypal-account-security-verification-login-update-center.test"
+                },
+                {
+                    "code": "login_form",
+                    "label": "Login or verification pattern detected",
+                    "evidence": "The URL combines a known brand with login, verification, or security wording."
+                }
+            ],
+            "timestamp": "2026-06-25T11:17:45.119974",
+            "previous_hash": "62511bd36f13e82fc18edc0aa2983b08d5cfbf1bcdce52d0c7dba4d8bd7226ca"
+        }
+    }
+]
